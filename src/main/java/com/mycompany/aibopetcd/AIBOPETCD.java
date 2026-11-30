@@ -23,6 +23,8 @@ public class AIBOPETCD {
     static int contadorReportes = 1;
     static int contadorCollares = 1;
 
+
+    // este es un comentario en la rama feature examples
     public static void main(String[] args) {
 
         System.out.println("===== BIENVENIDO A AIBOPET =====");
