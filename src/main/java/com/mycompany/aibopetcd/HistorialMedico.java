@@ -11,7 +11,7 @@ public class HistorialMedico {
     public ArrayList<Vacuna> vacunas;
     public ArrayList<Medicamento> medicamentos;
 
-    
+    // esto es un comentario para probar lo de las ramas
 
     public HistorialMedico(String alergias) {
 
